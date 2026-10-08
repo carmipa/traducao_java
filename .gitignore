@@ -49,3 +49,11 @@ src/main/resources/application-local.yml
 src/main/resources/application-secrets.yml
 application-local.yml
 application-secrets.yml
+# Arquivos locais de assistentes de IA (nao versionar)
+.claude/
+.codex/
+.gemini/
+.cursor/
+.windsurf/
+.continue/
+.aider*
